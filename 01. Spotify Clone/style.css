@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    padding-bottom: 140px; /* Leave space so container content isn't blocked by panel */
+}
+
+nav {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+
+nav ul li {
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.brand img {
+    width: 35px;
+    margin-right: 8px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.container {
+    min-height: 65vh;
+    background-color: #1c1c1c;
+    color: white;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+}
+
+.songList {
+    width: 100%;
+}
+
+.songItemContainer {
+    margin-top: 24px;
+}
+
+.songItem {
+    height: 55px;
+    display: flex;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+    padding: 0 20px;
+}
+
+.songItem img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.songName {
+    flex-grow: 1;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.timestamp {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.timestamp i {
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 130px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    z-index: 100;
+}
+
+.icons {
+    margin-top: 14px; 
+}
+
+.icons i {
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+#myProgressBar {
+    width: 80vw; 
+    cursor: pointer;
+    accent-color: #1DB954;
+}
+
+.songInfo {
+    position: absolute;
+    left: 5vw;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.songInfo img {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
